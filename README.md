@@ -1,0 +1,27 @@
+# awesome-ai-blogs
+
+Tracking what frontier AI labs publish — multi-agent systems, model capability, model usage, and training.
+
+Maintained by [@qhy991](https://github.com/qhy991). Newest digest first.
+
+## Labs tracked
+
+| Lab | Blog | Notes |
+| --- | --- | --- |
+| Anthropic | [anthropic.com/news](https://www.anthropic.com/news) | news + research |
+| OpenAI | [openai.com/news](https://openai.com/news/) | news + research |
+| Thinking Machines Lab | [thinkingmachines.ai/blog](https://thinkingmachines.ai/blog) | low volume, deep posts |
+| Letta | [letta.com/blog](https://www.letta.com/blog/) | agent memory, swarms, harnesses |
+| Google DeepMind | [deepmind.google/discover/blog](https://deepmind.google/discover/blog/) | bonus source |
+
+## Digests
+
+| Date | Coverage |
+| --- | --- |
+| [2026-12-30](digests/2026-12-30.md) | Anthropic, OpenAI, Thinking Machines, Letta, DeepMind — newest per lab (Dec 17–23) |
+
+## Entry format
+
+Each digest groups posts by lab, newest first, with the publication date, a link, and a one-line
+takeaway. Posts that are only listed (not read in full) are marked as such, so a summary is never
+mistaken for a close read.
