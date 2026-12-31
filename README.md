@@ -18,6 +18,7 @@ Maintained by [@qhy991](https://github.com/qhy991). Newest digest first.
 
 | Date | Coverage |
 | --- | --- |
+| [2026-12-31](digests/2026-12-31.md) | Nothing new from any lab Dec 24–31; gap-fill of four Anthropic research posts (Dec 21–23) missed on 2026-12-30 |
 | [2026-12-30](digests/2026-12-30.md) | Anthropic, OpenAI, Thinking Machines, Letta, DeepMind — newest per lab (Dec 17–23) |
 
 ## Entry format
